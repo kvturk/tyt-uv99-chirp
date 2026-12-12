@@ -24,6 +24,9 @@ Developed against CHIRP `next-20261211`.
 2. Close the TYT software so that the COM port is free.
 3. In CHIRP, choose **File → Load Module** and select `tyt_uv99.py`. If the menu item is missing, turn on developer mode in the **Help** menu and restart CHIRP. Load the module again each time you start CHIRP.
 4. Choose **Radio → Download from radio**, then your port, **TYT** and **TH-UV99**.
+
+   ![TH-UV99 in the CHIRP model list](screenshot.png)
+
 5. **Save this first download as a backup** before you change anything.
 6. Edit, then choose **Radio → Upload to radio**. Do not unplug the cable or turn off the radio during the upload.
 
@@ -55,8 +58,11 @@ CHIRP `next-20261211` sürümüyle geliştirildi.
 
 1. `tyt_uv99.py` dosyasını indirin.
 2. COM portunun boşalması için TYT yazılımını kapatın.
-3. CHIRP'te **Dosya → Modül Yükle** ile `tyt_uv99.py` dosyasını seçin. Bu seçenek görünmüyorsa **Yardım** menüsünden geliştirici modunu açıp CHIRP'i yeniden başlatın. Modülü CHIRP'i her açtığınızda yeniden yükleyin.
+3. CHIRP'te **File (Dosya) → Modül Yükle** ile `tyt_uv99.py` dosyasını seçin. Bu seçenek görünmüyorsa **Yardım** menüsünden geliştirici modunu açıp CHIRP'i yeniden başlatın. Modülü CHIRP'i her açtığınızda yeniden yükleyin.
 4. **Telsiz → Telsizden indir** ile portunuzu, **TYT** ve **TH-UV99** modelini seçin.
+
+   ![CHIRP model listesinde TH-UV99](screenshot.png)
+
 5. Değişiklik yapmadan önce **bu ilk indirmeyi yedek olarak kaydedin**.
 6. Düzenleyip **Telsiz → Telsize yükle** deyin. Yükleme sırasında kabloyu çıkarmayın, radyoyu kapatmayın.
 
